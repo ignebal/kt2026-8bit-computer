@@ -18,7 +18,8 @@ Has 3 555 timers: astable (runs automatically, speed controlled by the potentiom
 
 Instruction register used for storing the current instruction that's being executed.
 
-## Extra notes(for simulator)
+## Extra notes
+- While working with real parts I had the chance to learn some basic soldering. For example: due to the switch not fitting the breadboard properly header pins needed to be attached.
 - The simulator allows wires to overlap pretty easily without taking up a lot of space like in the real life version, so a lot of the wires aren't visible from the top view, however when environment is spun around at an angle they're visible.
 - A good idea is to use different colours of wires when a lot are needed in one place. Personal example based on project is connecting the A and B registers to the ALU. When trying to follow the video "Building the ALU" and replicating it in the simulator I got often confused while using one colour to wire everything up like in the video, so the decision to take out those wires and redo them with different colours made everything much easier to assemble.
 - It's a good idea not to leave "floating" pins. While building the clock module I ran into issues with the LEDs not working properly at first due to IRST pin "floating" however it was cleared up in the video later on. So although the LED works without grounding in the video and when building the clock module with real parts it is a good practice to not leave "floating" pins, and a must thing to make sure of in the simulator, otherwise it will not work.
@@ -27,6 +28,3 @@ Instruction register used for storing the current instruction that's being execu
  
   <img width="89" height="111" alt="selection" src="https://github.com/user-attachments/assets/ffb1fd3f-e509-4c8b-b132-c7c43232d12a" />
 
-
-  ## Extra notes(real breadboards)
-  - While working with real parts I had the chance to learn some basic soldering. For example: due to the switch not fitting the breadboard properly header pins needed to be attached.
